@@ -1,10 +1,10 @@
-### # Date/Location: 01-March-2020 at 10:00 PM in ZOOM
+### # Date/Location: 15 September,2022 at 10:00 PM in ZOOM
 
 ### Information Updates/Reminders
 
 =============================
 
-The next 6-8 weeks, we are going to work on a project.
+The next 2 weeks, we are going to work on Sprint-1.
 
 Everyone should be able to use git, github wiki’s, Trello, Slack.
 
