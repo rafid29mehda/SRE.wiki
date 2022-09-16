@@ -1,4 +1,4 @@
-### # Date/Location: 15 September,2022 at 10:00 PM in ZOOM
+### # Date/Location: 15 September,2022 at 10:00 PM in Google Meet
 
 ### Information Updates/Reminders
 
